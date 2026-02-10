@@ -1,0 +1,402 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Palatino Linotype", Palatino, "URW Palladio L", "Book Antiqua", Georgia, serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Container */
+.container {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+/* Header */
+.site-header {
+  border-top: 5px solid #424242;
+  border-bottom: 1px solid #e8e8e8;
+  padding: 16px 0;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.site-title {
+  font-size: 26px;
+  font-weight: 300;
+  letter-spacing: -1px;
+}
+
+.site-title a {
+  color: #424242;
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  gap: 24px;
+}
+
+.site-nav a {
+  color: #111;
+  text-decoration: none;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+.site-nav a:hover {
+  text-decoration: underline;
+}
+
+.site-nav a.active {
+  font-weight: 600;
+}
+
+/* Links */
+a {
+  color: #2a7ae2;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Section headings with anchor */
+.section-heading {
+  font-size: 24px;
+  font-weight: 400;
+  margin-top: 36px;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+/* Post list */
+.post-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.post-list li {
+  margin-bottom: 28px;
+}
+
+.post-list .post-title {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.post-list .post-meta {
+  font-size: 13px;
+  color: #828282;
+  margin-left: 12px;
+}
+
+.post-list .post-summary {
+  margin-top: 4px;
+  color: #555;
+}
+
+.post-list .tags {
+  margin-top: 6px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.post-list .tag {
+  font-size: 12px;
+  color: #2a7ae2;
+  background: #f0f6ff;
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+
+.post-list .tag:hover {
+  background: #dfeaff;
+  text-decoration: none;
+}
+
+/* Contact links */
+.contact-links {
+  margin: 4px 0 32px;
+}
+
+.contact-links a {
+  color: #2a7ae2;
+  text-decoration: none;
+}
+
+.contact-links a:hover {
+  text-decoration: underline;
+}
+
+.contact-links .separator {
+  color: #828282;
+  margin: 0 6px;
+}
+
+/* Collapsible sections */
+.collapsible {
+  border-bottom: 1px solid #e8e8e8;
+  margin-bottom: 0;
+}
+
+.collapsible summary {
+  font-size: 24px;
+  font-weight: 400;
+  padding: 16px 0;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+.collapsible summary::-webkit-details-marker {
+  display: none;
+}
+
+.section-sub {
+  font-size: 16px;
+  font-weight: 300;
+  color: #999;
+  font-style: italic;
+  letter-spacing: -0.3px;
+}
+
+/* Binary Easter Egg */
+.binary-egg {
+  cursor: default;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+
+.binary-egg.morphed {
+  color: #00bb44;
+  text-shadow: 0 0 6px rgba(0, 187, 68, 0.25);
+}
+
+.collapsible summary::after {
+  content: "+";
+  font-size: 22px;
+  font-weight: 300;
+  color: #828282;
+  margin-left: auto;
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+
+.collapsible[open] summary::after {
+  content: "\2212";
+}
+
+.collapsible > *:not(summary) {
+  padding-bottom: 8px;
+}
+
+/* Article */
+.post-header {
+  margin-bottom: 32px;
+}
+
+.post-title-large {
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 2px;
+}
+
+.post-subtitle {
+  font-size: 18px;
+  color: #555;
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+.post-meta-block {
+  font-size: 14px;
+  color: #828282;
+}
+
+.post-meta-block .separator {
+  margin: 0 8px;
+}
+
+.post-figure {
+  margin: 0 0 32px 0;
+}
+
+.post-image {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.post-figure figcaption {
+  text-align: center;
+  font-size: 14px;
+  color: #828282;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+.post-body p {
+  margin-bottom: 20px;
+}
+
+.post-body h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 28px;
+  margin-bottom: 12px;
+}
+
+.post-body ol,
+.post-body ul {
+  margin-bottom: 20px;
+  padding-left: 24px;
+}
+
+.post-body ul {
+  list-style: disc;
+}
+
+.post-body ol {
+  list-style: decimal;
+}
+
+.post-body li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.post-body li ul {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.post-body blockquote {
+  border-left: 3px solid #333;
+  padding: 4px 0 4px 20px;
+  margin: 24px 0;
+  color: #333;
+  font-style: italic;
+}
+
+.post-body hr {
+  border: none;
+  border-top: 1px solid #e8e8e8;
+  margin: 36px 0;
+}
+
+.post-footer {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid #e8e8e8;
+}
+
+.post-disclosure {
+  font-size: 14px;
+  color: #828282;
+  margin-bottom: 16px;
+}
+
+.post-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.post-original {
+  font-size: 14px;
+  color: #828282;
+}
+
+/* Subscribe */
+.subscribe-box {
+  border-top: 1px solid #e8e8e8;
+  margin-top: 32px;
+  padding-top: 24px;
+}
+
+.subscribe-text {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.subscribe-form {
+  display: flex;
+  gap: 8px;
+}
+
+.subscribe-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.subscribe-input:focus {
+  outline: none;
+  border-color: #2a7ae2;
+}
+
+.subscribe-button {
+  padding: 8px 20px;
+  background: #2a7ae2;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.subscribe-button:hover {
+  background: #1a5bb5;
+}
+
+.subscribe-button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.subscribe-success {
+  font-size: 14px;
+  color: #2a7ae2;
+}
+
+.subscribe-error {
+  font-size: 14px;
+  color: #c0392b;
+  margin-top: 8px;
+}
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid #e8e8e8;
+  padding: 30px 0;
+  margin-top: 60px;
+  color: #828282;
+  font-size: 14px;
+}
+
+.footer-sep {
+  margin: 0 6px;
+}
+
+.footer-link {
+  color: #828282;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
